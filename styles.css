@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    margin: 0;
+    background-color: #dcdceb;
+}
+
+.datepicker-container {
+    width: 250px; 
+    position: relative; 
+}
+
+
+.datepicker-input-wrapper {
+    display: flex;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.date-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.calendar-button {
+    background-color: #eee;
+    border: none;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #555;
+    border-left: 1px solid #ccc;
+    transition: background-color 0.2s;
+}
+
+.calendar-button:hover {
+    background-color: #ddd;
+}
+.calendar-dropdown {
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    margin-top: 5px;
+    width: 100%; 
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1000; 
+    padding: 10px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 0 5px;
+}
+
+.mes&ano {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.nav-button {
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    color: #007bff; /* Color primario */
+    padding: 5px;
+    line-height: 1;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.nav-button:hover {
+    background-color: #f0f0f0;
+}
+
+.calendar {
+    display: grid;
+    /* 7 columnas de igual tamaño para los 7 días de la semana */
+    grid-template-columns: repeat(7, 1fr); 
+    gap: 2px;
+    text-align: center;
+}
+
+.day-label {
+    font-weight: bold;
+    color: #777;
+    padding: 5px 0;
+    font-size: 0.85em;
+}
+
+.day {
+    /* Estilo base para cada número de día */
+    padding: 8px 0;
+    font-size: 0.9em;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.day:hover {
+    background-color: #f0f0f0;
+}
+
+.day-empty {
+    /* Espacios vacíos al inicio del mes */
+    visibility: hidden;
+}
+
+.current-date {
+    /* Estilo para el día actual */
+    background-color: #007bff; /* Color primario */
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Opcional: Estilo al pasar el mouse por el día actual */
+.current-date:hover {
+    background-color: #0056b3; 
+}
